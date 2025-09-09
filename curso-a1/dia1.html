@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Día 1: El Alfabeto y los Números</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="../index.html" class="nav-link">Inicio</a>
+        <a href="../flashcards.html" class="nav-link">Flashcards</a>
+        <a href="../lessons.html" class="nav-link">Lecciones</a>
+        <a href="../quiz.html" class="nav-link">Quiz</a>
+        <a href="../task1.html" class="nav-link">Tarea 1 - UNAD</a>
+        <a href="../task2.html" class="nav-link">Tarea 2 - UNAD</a>
+        <a href="ingles-a1.html" class="nav-link active">Curso A1</a>
+    </nav>
+
+    <header>
+        <h1>Día 1: El Alfabeto y los Números (1-100)</h1>
+        <p>¡Arranca con el pie derecho! En esta lección, te familiarizarás con el abecedario y los números.</p>
+    </header>
+
+    <main class="study-material-container">
+        <section class="study-section">
+            <h2>8:00 - 9:00 a. m.: El Abecedario</h2>
+            <p>El abecedario es la base de la pronunciación. Es crucial que lo domines para poder deletrear palabras.</p>
+            <div id="alphabet-box">
+                </div>
+            <p class="study-tip"><strong>Tip:</strong> Presta especial atención a la pronunciación de vocales como A (ei), E (i), I (ai), O (ou), U (iu) y a letras que suenan similar, como B (bi) y V (vi), o G (yi) y J (yei).</p>
+            
+            <div class="task-section">
+                <h3>Práctica de Deletreo: Letras</h3>
+                <p>Escucha la letra y escríbela. ¡Practica el abecedario!</p>
+                <div id="spelling-practice-box">
+                    <p id="spelling-prompt-letters"></p>
+                    <input type="text" id="spelling-input-letters" placeholder="Escribe aquí...">
+                    <button id="spelling-check-button-letters">Verificar</button>
+                    <div id="spelling-feedback-letters"></div>
+                </div>
+            </div>
+
+            <div class="task-section">
+                <h3>Práctica de Pronunciación: El Alfabeto</h3>
+                <p>Lee la letra en voz alta. Haz clic en el micrófono para empezar.</p>
+                <div id="alphabet-pronunciation-box">
+                    <p id="alphabet-letter-to-read"></p>
+                    <button id="alphabet-record-button">Grabar</button>
+                    <button id="alphabet-next-button" style="display:none;">Siguiente</button>
+                    <div id="alphabet-pronunciation-feedback"></div>
+                </div>
+            </div>
+
+            <div class="task-section">
+                <h3>Identificación de Imágenes</h3>
+                <p>Mira la imagen y elige la primera letra de la palabra en inglés.</p>
+                <div id="image-identification-box">
+                    <img id="image-prompt" src="" alt="Objeto a identificar">
+                    <div id="image-options-container">
+                        </div>
+                    <div id="image-feedback"></div>
+                </div>
+            </div>
+            
+            <div class="task-section">
+                <h3>Formación de Palabras</h3>
+                <p>Arrastra las letras para formar la palabra que escuchas.</p>
+                <div id="word-formation-box">
+                    <button id="start-formation-game">Iniciar Juego</button>
+                    <p id="word-formation-prompt" style="display:none;"></p>
+                    <div id="word-formation-letters">
+                        </div>
+                    <button id="form-check-button" style="display:none;">Verificar</button>
+                    <button id="form-next-button" style="display:none;">Siguiente</button>
+                    <div id="formation-feedback"></div>
+                </div>
+            </div>
+
+            <div class="task-section">
+                <h3>Quiz del Abecedario</h3>
+                <p>Responde las preguntas para poner a prueba tu conocimiento del abecedario.</p>
+                <div id="alphabet-quiz-box">
+                    <h3 id="alphabet-question-text"></h3>
+                    <div id="alphabet-options-container">
+                        </div>
+                    <div id="alphabet-feedback"></div>
+                    <button id="alphabet-next-btn" style="display:none;">Siguiente</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>9:00 - 10:00 a. m.: Los Números Cardinales (1-100)</h2>
+            <p>Los números son esenciales para dar información básica como tu edad, número de teléfono o la hora.</p>
+            <div id="number-table-container">
+                </div>
+            
+            <div class="task-section">
+                <h3>Práctica de Deletreo: Números</h3>
+                <p>Escucha los números y escríbelos para reforzar tu aprendizaje.</p>
+                <div id="numbers-spelling-practice-box">
+                    <p id="spelling-prompt-numbers"></p>
+                    <input type="text" id="spelling-input-numbers" placeholder="Escribe aquí...">
+                    <button id="spelling-check-button-numbers">Verificar</button>
+                    <div id="spelling-feedback-numbers"></div>
+                </div>
+            </div>
+
+            <div class="task-section">
+                <h3>Dictado de Números</h3>
+                <p>Escucha la frase y escribe el número que se menciona.</p>
+                <div id="number-dictation-box">
+                    <button id="dictation-listen-button">🔊 Escuchar frase</button>
+                    <p id="dictation-prompt" style="display:none;"></p>
+                    <input type="text" id="dictation-input" placeholder="Escribe el número...">
+                    <button id="dictation-check-button">Verificar</button>
+                    <button id="dictation-next-button" style="display:none;">Siguiente</button>
+                    <div id="dictation-feedback"></div>
+                </div>
+            </div>
+
+            <div class="task-section">
+                <h3>Completa las Oraciones</h3>
+                <p>Escribe el número en inglés que falta para completar cada frase.</p>
+                <div id="numbers-writing-box">
+                    <p id="numbers-writing-prompt"></p>
+                    <input type="text" id="numbers-writing-input" placeholder="Escribe el número...">
+                    <button id="numbers-check-button">Verificar</button>
+                    <button id="numbers-next-writing-button" style="display:none;">Siguiente</button>
+                    <div id="numbers-writing-feedback"></div>
+                </div>
+            </div>
+            
+            <div class="task-section">
+                <h3>Quiz de Números</h3>
+                <p>Responde las preguntas para poner a prueba tu conocimiento de los números del 1 al 100.</p>
+                <div id="numbers-quiz-box">
+                    <h3 id="numbers-question-text"></h3>
+                    <div id="numbers-options-container">
+                        </div>
+                    <div id="numbers-feedback"></div>
+                    <button id="numbers-next-btn" style="display:none;">Siguiente</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="dia1.js"></script>
+</body>
+</html>

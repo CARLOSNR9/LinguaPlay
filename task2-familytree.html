@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Árbol Genealógico - Tarea 2</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="flashcards.html" class="nav-link">Flashcards</a>
+        <a href="lessons.html" class="nav-link">Lecciones</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="task1.html" class="nav-link">Tarea 1 - UNAD</a>
+        <a href="task2.html" class="nav-link active">Tarea 2 - UNAD</a>
+    </nav>
+
+    <header>
+        <h1>Lecciones Clave del OVI: El Árbol Genealógico</h1>
+        <p>Aprende el vocabulario y los pasos para crear tu propio "family tree".</p>
+    </header>
+
+    <main class="study-material-container">
+        <section class="study-section">
+            <h2>Guía de Estudio: Creando un Family Tree</h2>
+            <p>El OVI te enseña cómo y por qué son importantes los árboles genealógicos. Aquí tienes los puntos clave que debes entender:</p>
+            <ul class="key-points-list">
+                <li>
+                    <p><strong>Definición de "Family Tree":</strong> Un árbol genealógico es un diagrama que muestra las relaciones entre los miembros de una familia. [cite_start]Es una representación gráfica de la historia familiar que incluye nombres, fechas de nacimiento, fotos, etc. [cite: 41, 42]</p>
+                </li>
+                <li>
+                    [cite_start]<p><strong>Importancia del "Family Tree":</strong> Los árboles genealógicos no solo sirven para dar información familiar, sino también para encontrar parientes, conocer herencias de enfermedades, descubrir orígenes o simplemente por interés personal. [cite: 43]</p>
+                </li>
+                <li>
+                    [cite_start]<p><strong>Cómo crear un "Family Tree":</strong> El OVI te da seis pasos para crear uno, como decidir cuántas generaciones mostrar, empezar desde ti hacia atrás o desde la generación más antigua hacia abajo, y añadir descendientes, ancestros, cónyuges y hermanos. [cite: 44]</p>
+                </li>
+            </ul>
+        </section>
+        
+        <section class="task-section">
+            <h2>Práctica: Arma tu Árbol Genealógico</h2>
+            <p>Arrastra y suelta las palabras de la familia en el lugar correcto del diagrama. ¡Tú eres el centro!</p>
+            <div id="family-tree-exercise">
+                <div class="tree-container">
+                    <div class="draggable-zone" data-label="Grandfather"></div>
+                    <div class="draggable-zone" data-label="Grandmother"></div>
+                    <div class="draggable-zone" data-label="Father"></div>
+                    <div class="draggable-zone" data-label="Mother"></div>
+                    <div class="draggable-zone" data-label="You">Tú</div>
+                    <div class="draggable-zone" data-label="Brother"></div>
+                    <div class="draggable-zone" data-label="Sister"></div>
+                </div>
+                <div id="family-words-list">
+                    </div>
+                <button id="check-tree-btn">Verificar</button>
+                <div id="tree-feedback"></div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Practica con Flashcards: Palabras</h2>
+            <p>Usa estas fichas para memorizar el vocabulario de la familia. Pasa el mouse sobre ellas para ver la traducción y escuchar la pronunciación.</p>
+            <div id="loading-bar-container">
+                <p>Cargando audios, por favor espera...</p>
+                <div id="loading-bar"></div>
+            </div>
+            <div id="family-word-flashcards-grid">
+                </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Practica con Flashcards: Oraciones</h2>
+            <p>Ahora, usa estas fichas para practicar oraciones completas con el vocabulario.</p>
+            <div id="family-sentence-flashcards-grid">
+                </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Completa las Oraciones</h2>
+            <p>Escribe la palabra correcta para completar la oración. ¡Usa las palabras que acabas de aprender!</p>
+            <div id="writing-practice-box">
+                <p id="writing-prompt"></p>
+                <input type="text" id="writing-input" placeholder="Escribe aquí...">
+                <button id="check-button">Verificar</button>
+                <button id="next-writing-button" style="display:none;">Siguiente</button>
+                <div id="writing-feedback"></div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Práctica de Pronunciación</h2>
+            <p>Lee la oración en voz alta. Haz clic en el micrófono cuando estés lista para empezar.</p>
+            <div id="pronunciation-box">
+                <p id="sentence-to-read"></p>
+                <button id="record-button">
+                    <span class="mic-icon">🎤</span> Grabar
+                </button>
+                <button id="next-sentence-button" style="display:none;">Siguiente ▶️</button>
+                <div id="pronunciation-feedback"></div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Quiz de la Familia</h2>
+            <p>Responde las preguntas para poner a prueba tu conocimiento.</p>
+            <div id="family-quiz-box">
+                <h3 id="family-question-text"></h3>
+                <div id="family-options-container">
+                    </div>
+                <div id="family-feedback"></div>
+                <button id="family-next-btn" style="display:none;">Siguiente</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/task2-familytree.js"></script>
+</body>
+</html>

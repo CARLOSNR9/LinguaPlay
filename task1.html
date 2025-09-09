@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea 1 - UNAD</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="flashcards.html" class="nav-link">Flashcards</a>
+        <a href="lessons.html" class="nav-link">Lecciones</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="task1.html" class="nav-link active">Tarea 1 - UNAD</a>
+    </nav>
+
+    <header>
+        <h1>Tarea 1 - Exploración del Inglés</h1>
+        <p>Un espacio para repasar tu primera tarea de la UNAD, ¡hecho especialmente para ti!</p>
+    </header>
+
+    <main class="task-container">
+        <section class="task-section">
+            <h2>Mi Presentación Personal</h2>
+            <p>Aquí tienes tu presentación en inglés. ¡Practícala en voz alta!</p>
+            <div class="presentation-box">
+                <p>Hello, my name is <span class="highlight">Yeisi Yurleidy Diaz Andrade</span>.</p>
+                <p>I am <span class="highlight">twenty-three</span> years old.</p>
+                <p>I am a <span class="highlight">student at UNAD</span>.</p>
+                <p>I am from <span class="highlight">Colombia</span>, and I live in the municipality of <span class="highlight">Linares, Nariño</span></p>
+                <div class="presentation-controls">
+                    <button id="play-presentation-btn" class="audio-button">
+                        🔊
+                    </button>
+                    <a href="personal-presentation.html" class="review-link">Repaso del tema</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Mi Lista de Palabras</h2>
+            <p>Repasa las palabras de tu tarea en este formato interactivo.</p>
+            <div id="task-flashcards-grid">
+                </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Mi Grabación de Audio</h2>
+            <p>Escucha tu propia voz para mejorar tu pronunciación.</p>
+            <div class="audio-box">
+                <a href="https://voca.ro/leRx7Gr103vf" target="_blank" class="audio-link">Escuchar mi audio</a>
+            </div>
+        </section>
+
+
+        <section class="task-section">
+            <h2>Practica de Escritura</h2>
+            <p>¡Escribe la palabra correcta para completar la frase!</p>
+            <div id="writing-practice-box">
+                <p id="writing-prompt"></p>
+                <input type="text" id="writing-input" placeholder="Escribe aquí...">
+                <button id="check-button">Verificar</button>
+                <button id="next-writing-button" style="display:none;">Siguiente</button>
+                <div id="writing-feedback"></div>
+            </div>
+        </section>
+
+
+        
+
+        <section class="task-section">
+            <h2>Prueba de Conocimiento</h2>
+            <p>¡Veamos cuánto recuerdas! Responde las siguientes preguntas.</p>
+            <div id="task-quiz-box">
+                <h3 id="task-question-text"></h3>
+                <div id="task-options-container">
+                    </div>
+                <div id="task-feedback"></div>
+                <button id="task-next-question-btn" style="display:none;">Siguiente</button>
+            </div>
+            <div id="task-score-box" style="display:none;">
+                <h3>¡Quiz de la Tarea 1 terminado!</h3>
+                <p>Tu puntuación final: <span id="task-final-score">0</span></p>
+                <button id="task-restart-quiz-btn">Volver a empezar</button>
+            </div>
+        </section>
+        
+        <section class="task-section">
+            <h2>Historial de Puntuaciones</h2>
+            <p>Aquí puedes ver tus resultados anteriores y cómo has mejorado.</p>
+            <div id="score-history-list">
+                <p class="no-history">Aún no hay resultados. ¡Haz un quiz para empezar!</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/task1.js"></script>
+</body>
+</html>

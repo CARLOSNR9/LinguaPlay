@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apariencia Física - Tarea 2</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="flashcards.html" class="nav-link">Flashcards</a>
+        <a href="lessons.html" class="nav-link">Lecciones</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="task1.html" class="nav-link">Tarea 1 - UNAD</a>
+        <a href="task2.html" class="nav-link active">Tarea 2 - UNAD</a>
+    </nav>
+
+    <header>
+        <h1>Vocabulario de Apariencia Física</h1>
+        <p>Aprende a describir la altura y otras características de la página 19 de tu libro "English 1".</p>
+    </header>
+
+    <main class="study-material-container">
+        <section class="study-section">
+            <h2>Guía de Estudio: Describiendo la Altura</h2>
+            <p>El primer paso para describir tu apariencia es saber hablar sobre tu altura. Aquí tienes las palabras clave:</p>
+            <ul class="key-points-list">
+                <li>
+                    <p><strong>Tall / tallish</strong> (alto/a): Se usa para describir a una persona que es más alta que la mayoría.</p>
+                </li>
+                <li>
+                    <p><strong>Medium height</strong> (estatura media): Se usa para describir a una persona que tiene una altura promedio.</p>
+                </li>
+                <li>
+                    <p><strong>Short / shortish</strong> (bajo/a): Se usa para describir a una persona que es más baja que la mayoría.</p>
+                </li>
+                <li>
+                    <p><strong>Average</strong> (promedio): Se usa para describir a una persona que tiene una altura normal, sin destacar por ser alta o baja.</p>
+                </li>
+            </ul>
+        </section>
+
+       <section class="task-section">
+            <h2>Practica con Flashcards</h2>
+            <p>Usa estas fichas para memorizar las palabras de apariencia física. Pasa el mouse sobre ellas para ver la traducción y escuchar la pronunciación.</p>
+            <div id="task2-apariencia-flashcards-grid">
+                </div>
+
+            <h3 style="margin-top: 40px;">Oraciones de Ejemplo</h3>
+            <p>Aquí tienes oraciones completas para que veas cómo se usan estas palabras en un contexto real.</p>
+            <div id="task2-apariencia-sentences-grid">
+                </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Completa las Oraciones</h2>
+            <p>Escribe la palabra correcta para completar la oración. ¡Usa las palabras que acabas de aprender!</p>
+            <div id="writing-practice-box">
+                <p id="writing-prompt"></p>
+                <input type="text" id="writing-input" placeholder="Escribe aquí...">
+                <button id="check-button">Verificar</button>
+                <button id="next-writing-button" style="display:none;">Siguiente</button>
+                <div id="writing-feedback"></div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Quiz de Apariencia Física</h2>
+            <p>Responde las preguntas para poner a prueba tu conocimiento.</p>
+            <div id="apariencia-quiz-box">
+                <h3 id="apariencia-question-text"></h3>
+                <div id="apariencia-options-container">
+                    </div>
+                <div id="apariencia-feedback"></div>
+                <button id="apariencia-next-btn" style="display:none;">Siguiente</button>
+            </div>
+        </section>
+
+<section class="task-section">
+            <h2>Practica tu Pronunciación</h2>
+            <p>Lee la oración en voz alta. Haz clic en el micrófono cuando estés lista para empezar.</p>
+            <div id="pronunciation-box">
+                <p id="sentence-to-read"></p>
+                <button id="record-button">
+                    <span class="mic-icon">🎤</span> Grabar
+                </button>
+                <button id="next-sentence-button" style="display:none;">Siguiente ▶️</button>
+                <div id="pronunciation-feedback"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/task2-apariencia.js"></script>
+</body>
+</html>

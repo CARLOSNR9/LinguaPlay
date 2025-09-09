@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saludos y Presentaciones - Tarea 2</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="flashcards.html" class="nav-link">Flashcards</a>
+        <a href="lessons.html" class="nav-link">Lecciones</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="task1.html" class="nav-link">Tarea 1 - UNAD</a>
+        <a href="task2.html" class="nav-link active">Tarea 2 - UNAD</a>
+    </nav>
+
+    <header>
+        <h1>Saludos y Presentaciones</h1>
+        <p>Aprende las frases y preguntas clave de las páginas 10 a 12 de tu libro.</p>
+    </header>
+
+    <main class="study-material-container">
+        <section class="study-section">
+            <h2>Guía de Estudio: Saludos y Presentaciones Básicas</h2>
+            <p>Este tema es un repaso de las estructuras que usaste en la Tarea 1, pero con más ejemplos para que te sientas segura al interactuar.</p>
+            <div class="material-guide">
+                <h3>1. ¡Preséntate!</h3>
+                <p>Usa estas frases para presentarte. La forma más común es con **"Hello"** y **"I'm..."</p>
+                <div class="example-phrases">
+                    <p>Hello, I'm Yeisi. (Hola, soy Yeisi.)</p>
+                    <p>I'm 23 years old. (Tengo 23 años.)</p>
+                </div>
+                <h3>2. Haz Preguntas</h3>
+                <p>Las páginas 11 y 12 te enseñan a hacer preguntas para conocer a otras personas.</p>
+                <div class="example-phrases">
+                    <p><strong>What's your name?</strong> (¿Cuál es tu nombre?)</p>
+                    <p><strong>How old are you?</strong> (¿Cuántos años tienes?)</p>
+                    <p><strong>How do you spell that?</strong> (¿Cómo se deletrea eso?)</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Practica con Flashcards</h2>
+            <p>Usa estas fichas para memorizar las frases clave. Pasa el mouse sobre ellas para ver la traducción y escuchar la pronunciación.</p>
+            <div id="task2-saludos-flashcards-grid">
+                </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Completa las Oraciones</h2>
+            <p>Escribe la palabra correcta para completar la oración. ¡Usa las frases que acabas de aprender!</p>
+            <div id="writing-practice-box">
+                <p id="writing-prompt"></p>
+                <input type="text" id="writing-input" placeholder="Escribe aquí...">
+                <button id="check-button">Verificar</button>
+                <button id="next-writing-button" style="display:none;">Siguiente</button>
+                <div id="writing-feedback"></div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Practica tu Pronunciación</h2>
+            <p>Lee la oración en voz alta. Haz clic en el micrófono cuando estés lista para empezar.</p>
+            <div id="pronunciation-box">
+                <p id="sentence-to-read"></p>
+                <button id="record-button">
+                    <span class="mic-icon">🎤</span> Grabar
+                </button>
+                <button id="next-sentence-button" style="display:none;">Siguiente ▶️</button>
+                <div id="pronunciation-feedback"></div>
+            </div>
+        </section>
+        
+        <section class="task-section">
+            <h2>Quiz de Saludos y Presentaciones</h2>
+            <p>Responde las preguntas para poner a prueba tu conocimiento.</p>
+            <div id="saludos-quiz-box">
+                <h3 id="saludos-question-text"></h3>
+                <div id="saludos-options-container">
+                    </div>
+                <div id="saludos-feedback"></div>
+                <button id="saludos-next-btn" style="display:none;">Siguiente</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/task2-waytogo.js"></script>
+</body>
+</html>

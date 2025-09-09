@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vocabulario de Matemáticas - Tarea 2</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="flashcards.html" class="nav-link">Flashcards</a>
+        <a href="lessons.html" class="nav-link">Lecciones</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="task1.html" class="nav-link">Tarea 1 - UNAD</a>
+        <a href="task2.html" class="nav-link active">Tarea 2 - UNAD</a>
+    </nav>
+
+    <header>
+        <h1>Vocabulario de Matemáticas (OVA)</h1>
+        <p>Aprende a identificar y usar el vocabulario básico de las operaciones matemáticas.</p>
+    </header>
+
+    <main class="study-material-container">
+        <section class="study-section">
+            <h2>Análisis del OVA: Operaciones Básicas</h2>
+            <p>El OVA que te enviaron es una guía interactiva que te presenta las cuatro operaciones principales en inglés. El objetivo es que aprendas a asociar los símbolos con las palabras correctas.</p>
+            <ul class="key-points-list">
+                <li>
+                    <p><strong>Addition (+)</strong>: Suma</p>
+                </li>
+                <li>
+                    <p><strong>Subtraction (-)</strong>: Resta</p>
+                </li>
+                <li>
+                    <p><strong>Multiplication (x)</strong>: Multiplicación</p>
+                </li>
+                <li>
+                    <p><strong>Division (÷)</strong>: División</p>
+                </li>
+            </ul>
+            <p>El OVA incluye ejemplos prácticos y ejercicios de arrastrar y soltar para que puedas practicar, como relacionar las palabras "Plus", "Minus", "Times" y "Divided by" con los símbolos correspondientes.</p>
+        </section>
+        
+        <section class="task-section">
+            <h2>Práctica: Arrastra y Suelta</h2>
+            <p>Arrastra las palabras a la operación matemática correcta.</p>
+            <div id="math-exercise">
+                <div class="math-container">
+                    <div class="operation-zone" data-label="Plus">+</div>
+                    <div class="operation-zone" data-label="Minus">-</div>
+                    <div class="operation-zone" data-label="Times">x</div>
+                    <div class="operation-zone" data-label="Divided by">÷</div>
+                </div>
+                <div id="math-words-list">
+                    </div>
+                <button id="check-math-btn">Verificar</button>
+                <div id="math-feedback"></div>
+            </div>
+        </section>
+        
+        <section class="task-section">
+            <h2>Practica con Flashcards: Palabras</h2>
+            <p>Pasa el mouse sobre ellas para ver la traducción y escuchar la pronunciación.</p>
+            <div id="math-word-flashcards-grid">
+                </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Practica con Flashcards: Oraciones</h2>
+            <p>Pasa el mouse sobre ellas para ver la traducción y escuchar la pronunciación.</p>
+            <div id="math-sentence-flashcards-grid">
+                </div>
+        </section>
+        
+        <section class="task-section">
+            <h2>Completa las Oraciones</h2>
+            <p>Escribe la palabra correcta para completar cada frase.</p>
+            <div id="math-writing-box">
+                <p id="math-writing-prompt"></p>
+                <input type="text" id="math-writing-input" placeholder="Escribe aquí tu respuesta...">
+                <button id="math-check-button">Verificar</button>
+                <button id="math-next-writing-button" style="display:none;">Siguiente</button>
+                <div id="math-writing-feedback"></div>
+            </div>
+        </section>
+        
+        <section class="task-section">
+            <h2>Práctica de Pronunciación</h2>
+            <p>Lee la oración en voz alta. Haz clic en el micrófono cuando estés lista para empezar.</p>
+            <div id="math-pronunciation-box">
+                <p id="math-sentence-to-read"></p>
+                <button id="math-record-button">Grabar</button>
+                <button id="math-next-sentence-button" style="display:none;">Siguiente</button>
+                <div id="math-pronunciation-feedback"></div>
+            </div>
+        </section>
+        
+        <section class="task-section">
+            <h2>Prueba de Conocimiento</h2>
+            <p>¡Veamos cuánto recuerdas! Responde las siguientes preguntas.</p>
+            <div id="math-quiz-box">
+                <div id="math-question-text"></div>
+                <div id="math-options-container"></div>
+                <div id="math-feedback-quiz"></div>
+                <button id="math-next-btn" style="display:none;">Siguiente</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/task2-math.js"></script>
+</body>
+</html>

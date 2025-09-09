@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Verbo To Be - Tarea 2</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="flashcards.html" class="nav-link">Flashcards</a>
+        <a href="lessons.html" class="nav-link">Lecciones</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="task1.html" class="nav-link">Tarea 1 - UNAD</a>
+        <a href="task2.html" class="nav-link active">Tarea 2 - UNAD</a>
+    </nav>
+
+    <header>
+        <h1>El Verbo "To Be"</h1>
+        <p>Aprende el uso del verbo más importante del inglés.</p>
+    </header>
+
+    <main class="study-material-container">
+        <section class="study-section">
+            <h2>Guía de Estudio: Conjugación y Uso</h2>
+            <p>El verbo "to be" significa **"ser"** o **"estar"**. Es fundamental para presentarte, describir personas o cosas, y hablar de lugares.</p>
+            <h3>Conjugación en Presente Simple</h3>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Pronombre</th>
+                            <th>Conjugación</th>
+                            <th>Ejemplo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>I (Yo)</td>
+                            <td>am</td>
+                            <td>I **am** happy. (Yo soy/estoy feliz.)</td>
+                        </tr>
+                        <tr>
+                            <td>You (Tú)</td>
+                            <td>are</td>
+                            <td>You **are** a student. (Tú eres un estudiante.)</td>
+                        </tr>
+                        <tr>
+                            <td>He (Él)</td>
+                            <td>is</td>
+                            <td>He **is** from Colombia. (Él es de Colombia.)</td>
+                        </tr>
+                        <tr>
+                            <td>She (Ella)</td>
+                            <td>is</td>
+                            <td>She **is** tall. (Ella es alta.)</td>
+                        </tr>
+                        <tr>
+                            <td>It (Eso)</td>
+                            <td>is</td>
+                            <td>It **is** a book. (Eso es un libro.)</td>
+                        </tr>
+                        <tr>
+                            <td>We (Nosotros)</td>
+                            <td>are</td>
+                            <td>We **are** friends. (Nosotros somos amigos.)</td>
+                        </tr>
+                        <tr>
+                            <td>They (Ellos)</td>
+                            <td>are</td>
+                            <td>They **are** at home. (Ellos están en casa.)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Práctica: Arrastra y Suelta</h2>
+            <p>Arrastra la conjugación correcta del verbo "to be" al pronombre que le corresponde.</p>
+            <div id="tobe-drag-drop-box">
+                <div id="conjugations-list">
+                    </div>
+                <div id="pronoun-conjugation-grid">
+                    <div class="drag-zone">
+                        <p class="pronoun">I</p>
+                        <div class="drop-target" data-answer="am"></div>
+                    </div>
+                    <div class="drag-zone">
+                        <p class="pronoun">You</p>
+                        <div class="drop-target" data-answer="are"></div>
+                    </div>
+                    <div class="drag-zone">
+                        <p class="pronoun">He</p>
+                        <div class="drop-target" data-answer="is"></div>
+                    </div>
+                    <div class="drag-zone">
+                        <p class="pronoun">She</p>
+                        <div class="drop-target" data-answer="is"></div>
+                    </div>
+                    <div class="drag-zone">
+                        <p class="pronoun">It</p>
+                        <div class="drop-target" data-answer="is"></div>
+                    </div>
+                    <div class="drag-zone">
+                        <p class="pronoun">We</p>
+                        <div class="drop-target" data-answer="are"></div>
+                    </div>
+                    <div class="drag-zone">
+                        <p class="pronoun">They</p>
+                        <div class="drop-target" data-answer="are"></div>
+                    </div>
+                </div>
+                <button id="check-conjugation-btn">Verificar</button>
+                <div id="tobe-drag-drop-feedback"></div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Practica con Flashcards</h2>
+            <p>Usa estas fichas para memorizar la conjugación del verbo.</p>
+            <div id="tobe-flashcards-grid">
+                </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Practica con Flashcards: Oraciones</h2>
+            <p>Usa estas fichas para ver el verbo "to be" en oraciones completas.</p>
+            <div id="tobe-sentence-flashcards-grid">
+                </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Completa las Oraciones</h2>
+            <p>Escribe la forma correcta del verbo "to be" (am, is, are).</p>
+            <div id="tobe-writing-box">
+                <p id="tobe-writing-prompt"></p>
+                <input type="text" id="tobe-writing-input" placeholder="Escribe 'am', 'is' o 'are'...">
+                <button id="tobe-check-button">Verificar</button>
+                <button id="tobe-next-writing-button" style="display:none;">Siguiente</button>
+                <div id="tobe-writing-feedback"></div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Práctica de Pronunciación</h2>
+            <p>Lee la oración en voz alta. Haz clic en el micrófono cuando estés lista para empezar.</p>
+            <div id="tobe-pronunciation-box">
+                <p id="tobe-sentence-to-read"></p>
+                <button id="tobe-record-button">Grabar</button>
+                <button id="tobe-next-sentence-button" style="display:none;">Siguiente</button>
+                <div id="tobe-pronunciation-feedback"></div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Quiz del Verbo "To Be"</h2>
+            <p>Responde las preguntas para poner a prueba tu conocimiento.</p>
+            <div id="tobe-quiz-box">
+                <h3 id="tobe-question-text"></h3>
+                <div id="tobe-options-container">
+                    </div>
+                <div id="tobe-feedback"></div>
+                <button id="tobe-next-btn" style="display:none;">Siguiente</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/task2-tobe.js"></script>
+</body>
+</html>
